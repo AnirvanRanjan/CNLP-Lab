@@ -27,7 +27,7 @@ const THEME = {
 const HEX = { bg: "0B1222", panel: "141E33", panel2: "1B2740", ink: "EEF2F8", muted: "A9B4C7", dim: "7B8699",
   grid: "26324A", gold: "E8C27A", base: "4B93EF", bt: "F27C48", nllb: "2FC493" };
 const INDIC = "Nirmala UI";
-const TEAM = [["Amulya Jain", "500122439"], ["Himanshu Pokhriyal", "500121200"], ["Anirvan Ranjan", "500119330"], ["Narind Verma", "500121898"], ["Somansh Goel", "500123667"]];
+const TEAM = ["Amulya Jain", "Himanshu Pokhriyal", "Anirvan Ranjan", "Narind Verma", "Somansh Goel"];
 const SUBJECT = "Computational Linguistics and Natural Language Processing Lab", FACULTY = "Dr Sahinur Rehman Laskar", INSTITUTION = "University of Petroleum and Energy Studies (UPES)";
 
 const pres = new pptxgen();
@@ -126,8 +126,7 @@ const darkChart = (o) => Object.assign({
   for (let i = 0; i < 5; i++) {
     const x = tx0 + i * (tw + tg);
     card(s, x, 4.5, tw, 0.95, "team member");
-    s.addText([{ text: TEAM[i][0], options: { fontSize: 14, bold: true, color: C.background1, breakLine: true } },
-      { text: "SAP ID " + TEAM[i][1], options: { fontSize: 12, color: C.background2 } }],
+    s.addText([{ text: TEAM[i], options: { fontSize: 14, bold: true, color: C.background1 } }],
       { x, y: 4.5, w: tw, h: 0.95, align: "center", valign: "middle", margin: 0, isTextBox: true });
   }
   [["COURSE", SUBJECT, 5.2], ["FACULTY", FACULTY, 3.0], ["INSTITUTION", INSTITUTION, 3.6]].reduce((x, [lab, val, w]) => {

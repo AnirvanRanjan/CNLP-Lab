@@ -1,6 +1,6 @@
 # Low-Resource Neural Machine Translation on the WMT26 Indic MT Task
 
-**Team:** Amulya Jain (500122439), Himanshu Pokhriyal (500121200), Anirvan Ranjan (500119330), Narind Verma (500121898), Somansh Goel (500123667)
+**Team:** Amulya Jain, Himanshu Pokhriyal, Anirvan Ranjan, Narind Verma, Somansh Goel
 **Course / faculty / institution:** Computational Linguistics and Natural Language Processing Lab · Dr Sahinur Rehman Laskar · University of Petroleum and Energy Studies (UPES)
 
 ## Abstract

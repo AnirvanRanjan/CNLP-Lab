@@ -1,7 +1,6 @@
 # Project: Name That LLM (Authorship Attribution of LLM Text)
 
 **Name:** Somansh Goel  
-**SAP ID:** 500123667  
 **Competition:** [Kaggle: Name That LLM](https://www.kaggle.com/competitions/name-that-llm)
 
 ## Objective

@@ -20,13 +20,13 @@ significantly better in every direction. Back-translation helps only the smalles
 slightly hurts the others. That is an honest negative result, explained in §8.
 
 ## 2. Team and contributions
-| Member | SAP ID | Role | Contribution |
-|---|---|---|---|
-| Amulya Jain | 500122439 | M1 Data collection | download, checksums, alignment checks, raw splits, `docs/SOURCES.md` (`src/data/`) |
-| Himanshu Pokhriyal | 500121200 | M2 Preprocessing & EDA | cleaning, script checks, SentencePiece, EDA figures (`src/preprocess/`, `src/eda/`) |
-| Anirvan Ranjan | 500119330 | M3 Baseline | Transformer, beam search, training loop, learning curve (`src/models/baseline/`) |
-| Narind Verma | 500121898 | M4 Advanced models | back-translation pipeline, NLLB-200 fine-tuning (`src/models/advanced/`) |
-| Somansh Goel | 500123667 | M5 Evaluation & integration | metrics, bootstrap/significance, error analysis, figures, report, repo (`src/eval/`, `src/viz/`) |
+| Member | Role | Contribution |
+|---|---|---|
+| Amulya Jain | M1 Data collection | download, checksums, alignment checks, raw splits, `docs/SOURCES.md` (`src/data/`) |
+| Himanshu Pokhriyal | M2 Preprocessing & EDA | cleaning, script checks, SentencePiece, EDA figures (`src/preprocess/`, `src/eda/`) |
+| Anirvan Ranjan | M3 Baseline | Transformer, beam search, training loop, learning curve (`src/models/baseline/`) |
+| Narind Verma | M4 Advanced models | back-translation pipeline, NLLB-200 fine-tuning (`src/models/advanced/`) |
+| Somansh Goel | M5 Evaluation & integration | metrics, bootstrap/significance, error analysis, figures, report, repo (`src/eval/`, `src/viz/`) |
 
 Subject: Computational Linguistics and Natural Language Processing Lab · Faculty: Dr Sahinur Rehman Laskar · Institution: University of Petroleum and Energy Studies (UPES)
 
